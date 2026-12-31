@@ -1,0 +1,63 @@
+{
+  "source_sha256": "26046a6af2a5ded525ce8429898e0eebf8d33cac512378e0de71b64eadda2b03",
+  "original_names_and_counts": {
+    "32": {
+      "alibi": 29824,
+      "rope": 46208,
+      "nope": 29824
+    },
+    "64": {
+      "alibi": 108800,
+      "rope": 141568,
+      "nope": 108800
+    },
+    "128": {
+      "alibi": 414208,
+      "rope": 479744,
+      "nope": 414208
+    },
+    "256": {
+      "alibi": 1614848,
+      "rope": 1745920,
+      "nope": 1614848
+    }
+  },
+  "train_queries": [
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "train_grad_rows": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "test_queries": [
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19
+  ],
+  "rows_10_onward_decay_only": true,
+  "changed_argmax_after_zeroing_rows_10_to_19": 214,
+  "positions": 640,
+  "zero_table_equals_removed": true,
+  "implementation_matches_hybrid": true,
+  "torch": "2.16.0+cpu",
+  "numpy": "2.3.5"
+}
